@@ -1,0 +1,5 @@
+operation,rows
+raw_rows,447915
+removed_conflicting_label_rows,7827
+removed_exact_duplicates,134642
+final_rows,305446

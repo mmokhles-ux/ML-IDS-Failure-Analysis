@@ -1,0 +1,118 @@
+{
+  "n_rows": 447915,
+  "n_cols": 78,
+  "duplicated_column_names": [],
+  "id_or_shortcut_columns_present": [],
+  "raw_label_values": {
+    "0": 358332,
+    "4": 30951,
+    "5": 29613,
+    "7": 16735,
+    "6": 4632,
+    "3": 4467,
+    "8": 2102,
+    "2": 452,
+    "1": 385,
+    "9": 246
+  },
+  "inf_counts": {},
+  "nan_counts": {},
+  "negative_counts": {},
+  "zero_variance": [
+    "bwd_psh_flags",
+    "fwd_urg_flags",
+    "bwd_urg_flags",
+    "urg_flag_count",
+    "cwr_flag_count",
+    "ece_flag_count",
+    "fwd_bytes_bulk_avg",
+    "fwd_packet_bulk_avg",
+    "fwd_bulk_rate_avg"
+  ],
+  "highly_correlated_pairs_gt_0.98": [
+    [
+      "flow_duration",
+      "fwd_iat_total"
+    ],
+    [
+      "total_fwd_packet",
+      "fwd_header_length"
+    ],
+    [
+      "total_length_of_fwd_packet",
+      "fwd_act_data_pkts"
+    ],
+    [
+      "fwd_packet_length_mean",
+      "fwd_segment_size_avg"
+    ],
+    [
+      "bwd_packet_length_mean",
+      "bwd_segment_size_avg"
+    ],
+    [
+      "flow_packets_s",
+      "fwd_packets_s"
+    ],
+    [
+      "flow_iat_mean",
+      "fwd_iat_mean"
+    ],
+    [
+      "flow_iat_std",
+      "fwd_iat_mean"
+    ],
+    [
+      "flow_iat_std",
+      "fwd_iat_std"
+    ],
+    [
+      "flow_iat_max",
+      "fwd_iat_max"
+    ],
+    [
+      "flow_iat_max",
+      "idle_mean"
+    ],
+    [
+      "flow_iat_max",
+      "idle_max"
+    ],
+    [
+      "fwd_iat_max",
+      "idle_mean"
+    ],
+    [
+      "fwd_iat_max",
+      "idle_max"
+    ],
+    [
+      "bwd_iat_mean",
+      "bwd_iat_std"
+    ],
+    [
+      "packet_length_mean",
+      "average_packet_size"
+    ],
+    [
+      "bwd_bytes_bulk_avg",
+      "bwd_packet_bulk_avg"
+    ],
+    [
+      "subflow_bwd_packets",
+      "subflow_bwd_bytes"
+    ],
+    [
+      "idle_mean",
+      "idle_max"
+    ],
+    [
+      "idle_mean",
+      "idle_min"
+    ],
+    [
+      "idle_max",
+      "idle_min"
+    ]
+  ]
+}
