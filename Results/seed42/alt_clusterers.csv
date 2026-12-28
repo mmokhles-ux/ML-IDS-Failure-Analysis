@@ -1,0 +1,17 @@
+dataset,seed,model,kind,space,k,method,ari_vs_kmeans,nmi_vs_attack
+cicids2017,42,lgbm,FN,A,3,gmm,1.0,0.04860035171337572
+cicids2017,42,lgbm,FN,A,3,agglomerative_ward,1.0,0.04860035171337572
+cicids2017,42,lgbm,FN,B,4,gmm,0.5643553305923483,0.07656873905567528
+cicids2017,42,lgbm,FN,B,4,agglomerative_ward,0.5838806636433422,0.06914348300318524
+cicids2017,42,lgbm,FP,A,2,gmm,0.033435242706286256,0.0
+cicids2017,42,lgbm,FP,A,2,agglomerative_ward,1.0,0.0
+cicids2017,42,lgbm,FP,B,10,gmm,0.5667402181621826,0.0
+cicids2017,42,lgbm,FP,B,10,agglomerative_ward,0.45025181486278343,0.0
+cicids2017,42,xgb,FN,A,2,gmm,1.0,0.044747371357974436
+cicids2017,42,xgb,FN,A,2,agglomerative_ward,1.0,0.044747371357974436
+cicids2017,42,xgb,FN,B,3,gmm,1.0,0.090802163318475
+cicids2017,42,xgb,FN,B,3,agglomerative_ward,1.0,0.090802163318475
+cicids2017,42,xgb,FP,A,2,gmm,0.47627240360027545,0.0
+cicids2017,42,xgb,FP,A,2,agglomerative_ward,1.0,0.0
+cicids2017,42,xgb,FP,B,2,gmm,0.7240095448414098,0.0
+cicids2017,42,xgb,FP,B,2,agglomerative_ward,0.8014830054506499,0.0

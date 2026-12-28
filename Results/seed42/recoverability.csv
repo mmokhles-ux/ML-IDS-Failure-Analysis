@@ -1,0 +1,13 @@
+dataset,seed,model,cid,size,recoverable_fraction,median_score,fixable_by_threshold
+cicids2017,42,lgbm,lgbm|FN|A|0,136,1.0,0.35723002592768216,True
+cicids2017,42,lgbm,lgbm|FN|A|1,1,1.0,0.4620421612127766,True
+cicids2017,42,lgbm,lgbm|FN|A|2,2,1.0,0.19664175284955848,True
+cicids2017,42,lgbm,lgbm|FN|B|0,86,1.0,0.37684957695911087,True
+cicids2017,42,lgbm,lgbm|FN|B|1,7,1.0,0.14782912555617825,True
+cicids2017,42,lgbm,lgbm|FN|B|2,44,1.0,0.29954964515827753,True
+cicids2017,42,lgbm,lgbm|FN|B|3,2,1.0,0.3821064668560341,True
+cicids2017,42,xgb,xgb|FN|A|0,130,1.0,0.35649561882019043,True
+cicids2017,42,xgb,xgb|FN|A|1,4,1.0,0.3509034812450409,True
+cicids2017,42,xgb,xgb|FN|B|0,121,1.0,0.3627128601074219,True
+cicids2017,42,xgb,xgb|FN|B|1,9,1.0,0.1559513360261917,True
+cicids2017,42,xgb,xgb|FN|B|2,4,1.0,0.3995094299316406,True

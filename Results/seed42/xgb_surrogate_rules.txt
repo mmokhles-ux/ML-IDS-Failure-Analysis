@@ -1,0 +1,131 @@
+### xgb|FN|A|0 (size=130, fidelity acc=0.445, F1=0.381)
+|--- fwd_iat_mean <= 25100.75
+|   |--- flow_duration <= 13384.50
+|   |   |--- fwd_init_win_bytes <= 15431.50
+|   |   |   |--- class: 0.0
+|   |   |--- fwd_init_win_bytes >  15431.50
+|   |   |   |--- class: 1.0
+|   |--- flow_duration >  13384.50
+|   |   |--- bwd_packets_s <= 15.88
+|   |   |   |--- class: 1.0
+|   |   |--- bwd_packets_s >  15.88
+|   |   |   |--- class: 0.0
+|--- fwd_iat_mean >  25100.75
+|   |--- bwd_packets_s <= 18.04
+|   |   |--- fwd_iat_max <= 153246.50
+|   |   |   |--- class: 0.0
+|   |   |--- fwd_iat_max >  153246.50
+|   |   |   |--- class: 1.0
+|   |--- bwd_packets_s >  18.04
+|   |   |--- fwd_packets_s <= 42.82
+|   |   |   |--- class: 1.0
+|   |   |--- fwd_packets_s >  42.82
+|   |   |   |--- class: 1.0
+
+
+### xgb|FN|B|0 (size=121, fidelity acc=0.342, F1=0.383)
+|--- flow_duration <= 194752.00
+|   |--- fwd_packets_s <= 9.01
+|   |   |--- flow_duration <= 157060.50
+|   |   |   |--- class: 1.0
+|   |   |--- flow_duration >  157060.50
+|   |   |   |--- class: 1.0
+|   |--- fwd_packets_s >  9.01
+|   |   |--- fwd_packets_s <= 27.06
+|   |   |   |--- class: 0.0
+|   |   |--- fwd_packets_s >  27.06
+|   |   |   |--- class: 1.0
+|--- flow_duration >  194752.00
+|   |--- class: 0.0
+
+
+### xgb|FN|B|1 (size=9, fidelity acc=nan, F1=nan)
+
+
+### xgb|FP|A|0 (size=4483, fidelity acc=0.580, F1=0.695)
+|--- fwd_header_length <= 168.00
+|   |--- fwd_iat_std <= 275382.67
+|   |   |--- fwd_packets_s <= 316.87
+|   |   |   |--- class: 1.0
+|   |   |--- fwd_packets_s >  316.87
+|   |   |   |--- class: 1.0
+|   |--- fwd_iat_std >  275382.67
+|   |   |--- fwd_packets_s <= 4.67
+|   |   |   |--- class: 1.0
+|   |   |--- fwd_packets_s >  4.67
+|   |   |   |--- class: 1.0
+|--- fwd_header_length >  168.00
+|   |--- bwd_packets_s <= 2.17
+|   |   |--- psh_flag_count <= 5.00
+|   |   |   |--- class: 1.0
+|   |   |--- psh_flag_count >  5.00
+|   |   |   |--- class: 0.0
+|   |--- bwd_packets_s >  2.17
+|   |   |--- total_length_of_bwd_packet <= 701.00
+|   |   |   |--- class: 0.0
+|   |   |--- total_length_of_bwd_packet >  701.00
+|   |   |   |--- class: 0.0
+
+
+### xgb|FP|A|1 (size=133, fidelity acc=0.794, F1=0.133)
+|--- flow_iat_min <= 73.50
+|   |--- fwd_packet_length_mean <= 30.50
+|   |   |--- fwd_header_length <= 44.00
+|   |   |   |--- class: 0.0
+|   |   |--- fwd_header_length >  44.00
+|   |   |   |--- class: 0.0
+|   |--- fwd_packet_length_mean >  30.50
+|   |   |--- fwd_packet_length_min <= 33.50
+|   |   |   |--- class: 1.0
+|   |   |--- fwd_packet_length_min >  33.50
+|   |   |   |--- class: 0.0
+|--- flow_iat_min >  73.50
+|   |--- bwd_packet_bulk_avg <= 2.00
+|   |   |--- class: 1.0
+|   |--- bwd_packet_bulk_avg >  2.00
+|   |   |--- class: 0.0
+
+
+### xgb|FP|B|0 (size=3713, fidelity acc=0.418, F1=0.061)
+|--- flow_duration <= 13171.50
+|   |--- fwd_iat_max <= 6674.50
+|   |   |--- class: 1.0
+|   |--- fwd_iat_max >  6674.50
+|   |   |--- fwd_iat_max <= 7494.50
+|   |   |   |--- class: 0.0
+|   |   |--- fwd_iat_max >  7494.50
+|   |   |   |--- class: 1.0
+|--- flow_duration >  13171.50
+|   |--- fwd_packet_length_std <= 565.08
+|   |   |--- bwd_packet_bulk_avg <= 13.00
+|   |   |   |--- class: 0.0
+|   |   |--- bwd_packet_bulk_avg >  13.00
+|   |   |   |--- class: 0.0
+|   |--- fwd_packet_length_std >  565.08
+|   |   |--- total_length_of_fwd_packet <= 5240.00
+|   |   |   |--- class: 0.0
+|   |   |--- total_length_of_fwd_packet >  5240.00
+|   |   |   |--- class: 1.0
+
+
+### xgb|FP|B|1 (size=903, fidelity acc=0.545, F1=0.381)
+|--- fwd_iat_mean <= 106348.12
+|   |--- flow_bytes_s <= 374000000.00
+|   |   |--- bwd_packet_length_std <= 636.58
+|   |   |   |--- class: 0.0
+|   |   |--- bwd_packet_length_std >  636.58
+|   |   |   |--- class: 0.0
+|   |--- flow_bytes_s >  374000000.00
+|   |   |--- class: 1.0
+|--- fwd_iat_mean >  106348.12
+|   |--- flow_iat_min <= 7.50
+|   |   |--- subflow_fwd_packets <= 19.50
+|   |   |   |--- class: 1.0
+|   |   |--- subflow_fwd_packets >  19.50
+|   |   |   |--- class: 0.0
+|   |--- flow_iat_min >  7.50
+|   |   |--- fwd_packet_length_std <= 122.57
+|   |   |   |--- class: 1.0
+|   |   |--- fwd_packet_length_std >  122.57
+|   |   |   |--- class: 1.0
+

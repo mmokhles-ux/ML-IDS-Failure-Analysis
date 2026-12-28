@@ -1,0 +1,155 @@
+{
+ "run_dir": "runs",
+ "seeds": [
+  42
+ ],
+ "dev_mode": false,
+ "dev_frac": 0.03,
+ "n_jobs": -1,
+ "primary": "cicids2017",
+ "secondary": "cicunsw",
+ "include_port_protocol": false,
+ "time_block": "5min",
+ "rows_per_block_fallback": 2000,
+ "corr_prune_thr": 0.98,
+ "class_weight_main": true,
+ "models": [
+  "lgbm",
+  "xgb"
+ ],
+ "tune": {
+  "n_trials": 60,
+  "inner_folds": 3,
+  "max_rows": 300000
+ },
+ "oof_folds": 5,
+ "select": {
+  "fpr": 0.005,
+  "margin": 0.02,
+  "n_boot": 500
+ },
+ "default_threshold": 0.5,
+ "pool": {
+  "max_per_kind": 20000,
+  "min_fn_flag": 300
+ },
+ "cluster": {
+  "k_max": 10,
+  "n_init": 20,
+  "n_init_boot": 3,
+  "n_boot": 30,
+  "ari_min": 0.7,
+  "sil_tol": 0.05,
+  "sil_sample": 10000,
+  "alt_agglo_max": 4000
+ },
+ "explain": {
+  "top_k": 5,
+  "ref_nn": 5,
+  "ref_pool_cap": 100000,
+  "support_queries": 300,
+  "surrogate_depth": 3,
+  "faith_n": 200,
+  "faith_random_draws": 10,
+  "stab_seeds": 10,
+  "stab_boot": 30,
+  "stab_min_jaccard": 0.6
+ },
+ "route": {
+  "min_errors": 25,
+  "band_q": 0.9,
+  "gate_q": 95,
+  "lam": 0.5,
+  "cap": 0.15,
+  "fp_budget": 0.1,
+  "grid_step": 0.001,
+  "grid_half": 0.3,
+  "n_boot": 200,
+  "boot_max_rows": 20000,
+  "rec_min": 0.2
+ },
+ "eval": {
+  "n_boot": 1000,
+  "prevalences": [
+   0.01,
+   0.001
+  ],
+  "latency_rows": 20000,
+  "latency_batch": 1000
+ },
+ "shap_group_rules": [
+  [
+   "iat",
+   [
+    "iat"
+   ]
+  ],
+  [
+   "flags",
+   [
+    "flag",
+    "flags",
+    "fin",
+    "syn",
+    "rst",
+    "psh",
+    "ack",
+    "urg",
+    "cwe",
+    "ece"
+   ]
+  ],
+  [
+   "window",
+   [
+    "win",
+    "window"
+   ]
+  ],
+  [
+   "active_idle",
+   [
+    "active",
+    "idle"
+   ]
+  ],
+  [
+   "rate",
+   [
+    "s",
+    "rate"
+   ]
+  ],
+  [
+   "pkt_len",
+   [
+    "length",
+    "segment",
+    "size",
+    "len"
+   ]
+  ],
+  [
+   "header",
+   [
+    "header"
+   ]
+  ],
+  [
+   "volume",
+   [
+    "total",
+    "subflow",
+    "bytes",
+    "packets",
+    "packet",
+    "count",
+    "bulk",
+    "duration",
+    "ratio",
+    "down",
+    "up"
+   ]
+  ]
+ ]
+}
